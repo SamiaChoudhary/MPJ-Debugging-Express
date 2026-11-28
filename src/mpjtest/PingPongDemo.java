@@ -22,6 +22,7 @@ public class PingPongDemo {
                 System.out.println("Process 0 sending counter = " + counter[0] + " to Process 1");
                 MPI.COMM_WORLD.Send(counter, 0, 1, MPI.INT, 1, TAG);
                 MPI.COMM_WORLD.Recv(counter, 0, 1, MPI.INT, 1, TAG);
-                
+                System.out.println("Process 0 received counter = " + counter[0] + " from Process 1");
+            } 
     }
 }
