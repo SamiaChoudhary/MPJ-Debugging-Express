@@ -28,6 +28,8 @@ public class PingPongDemo {
                 counter[0]++;
                 System.out.println("Process 1 incremented counter to " + counter[0] + " and sending back to Process 0");
                 MPI.COMM_WORLD.Send(counter, 0, 1, MPI.INT, 0, TAG);
-            
+            }
+        }
+       
     }
 }
