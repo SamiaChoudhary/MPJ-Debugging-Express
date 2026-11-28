@@ -33,6 +33,6 @@ public class PingPongDemo {
         if (rank == 0) {
             System.out.println("Ping-Pong completed cleanly! Final counter = " + counter[0]);
         }
-        
+        MPI.Finalize();
     }
 }
