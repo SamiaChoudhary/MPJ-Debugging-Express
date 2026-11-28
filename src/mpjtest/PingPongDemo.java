@@ -15,6 +15,7 @@ public class PingPongDemo {
         counter[0] = 0;
         final int LIMIT = 10;
         final int TAG = 0;
-        
+        while (counter[0] < LIMIT) {
+        }
     }
 }
