@@ -19,6 +19,7 @@ public class PingPongDemo {
         final int TAG = 0;
         while (counter[0] < LIMIT) {
             if (rank == 0) {
+                System.out.println("Process 0 sending counter = " + counter[0] + " to Process 1");
             }
     }
 }
