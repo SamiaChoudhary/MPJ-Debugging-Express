@@ -9,10 +9,10 @@ public class PingPongDemo {
    
         if (size != 2) {
             if (rank == 0) {
-                System.out.println("Error: PingPongDemo requires exactly 2 processes (np = 2).");
-            }
+                System.out.println("Error: PingPongDemo requires exactly 2 processes (np = 2).");}
             MPI.Finalize();
-            return;
-        }
+            return;}
+        counter[0] = 0;
+
     }
 }
