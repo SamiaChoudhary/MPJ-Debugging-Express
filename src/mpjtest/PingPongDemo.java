@@ -4,10 +4,10 @@ public class PingPongDemo {
     public static void main(String[] args) throws Exception {
         MPI.Init(args);
         int rank = MPI.COMM_WORLD.Rank();
-        int size = MPI.COMM_WORLD.Size();
+        int Size = MPI.COMM_WORLD.Size();
 
    
-        if (size != 2) {
+        if (Size != 2) {
             if (rank == 0) {
                 System.out.println("Error: PingPongDemo requires exactly 2 processes (np = 2).");
             }
